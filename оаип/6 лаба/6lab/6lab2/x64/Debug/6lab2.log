@@ -1,0 +1,5 @@
+﻿  6lab2.cpp
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab2\6lab2.cpp(3,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab2\6lab2.cpp(8,9): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab2\6lab2.cpp(12,9): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  6lab2.vcxproj -> C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\x64\Debug\6lab2.exe

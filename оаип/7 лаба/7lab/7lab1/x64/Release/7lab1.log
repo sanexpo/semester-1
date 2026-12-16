@@ -1,0 +1,7 @@
+﻿  7lab1.cpp
+C:\Users\User\Desktop\пи\лабы\оаип\7 лаба\7lab\7lab1\7lab1.cpp(2,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 4 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  7lab1.vcxproj -> C:\Users\User\Desktop\пи\лабы\оаип\7 лаба\7lab\x64\Release\7lab1.exe

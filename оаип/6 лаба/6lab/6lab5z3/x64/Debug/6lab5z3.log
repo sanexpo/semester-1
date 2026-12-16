@@ -1,0 +1,5 @@
+﻿  6lab5z3.cpp
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab5z3\6lab5z3.cpp(7,16): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab5z3\6lab5z3.cpp(7,25): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\6lab5z3\6lab5z3.cpp(15,10): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  6lab5z3.vcxproj -> C:\Users\User\Desktop\пи\лабы\оаип\6 лаба\6lab\x64\Debug\6lab5z3.exe
