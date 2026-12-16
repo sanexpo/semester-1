@@ -1,0 +1,4 @@
+﻿  5lab2.cpp
+C:\Users\User\Desktop\пи\лабы\оаип\5 лаба\5lab2\5lab2\5lab2.cpp(3,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\User\Desktop\пи\лабы\оаип\5 лаба\5lab2\5lab2\5lab2.cpp(6,25): warning C4101: u: неиспользованная локальная переменная
+  5lab2.vcxproj -> C:\Users\User\Desktop\пи\лабы\оаип\5 лаба\5lab2\x64\Debug\5lab2.exe

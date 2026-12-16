@@ -1,0 +1,5 @@
+﻿  3.cpp
+D:\Microsoft Visual Studio\VC\Tools\MSVC\14.44.35207\include\numbers(11): warning STL4038: The contents of <numbers> are available only with C++20 or later.
+C:\Users\User\Desktop\лабы\оаип\2 лаба\podgurskij2\3\3.cpp(4,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\User\Desktop\лабы\оаип\2 лаба\podgurskij2\3\3.cpp(12,2): warning C4091: : пропускается слева от "void", когда ни одна переменная не объявлена
+  3.vcxproj -> C:\Users\User\Desktop\лабы\оаип\2 лаба\podgurskij2\x64\Debug\3.exe

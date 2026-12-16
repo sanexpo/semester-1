@@ -1,0 +1,3 @@
+﻿  dop11.cpp
+E:\пи\оаип\2 лаба\podgurskij2\dop11\dop11.cpp(2,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  dop11.vcxproj -> E:\пи\оаип\2 лаба\podgurskij2\x64\Debug\dop11.exe
