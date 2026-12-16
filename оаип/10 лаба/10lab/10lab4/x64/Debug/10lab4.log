@@ -1,0 +1,3 @@
+﻿  10lab4.cpp
+E:\пи\оаип\10 лаба\10lab\10lab4\10lab4.cpp(2,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  10lab4.vcxproj -> E:\пи\оаип\10 лаба\10lab\x64\Debug\10lab4.exe

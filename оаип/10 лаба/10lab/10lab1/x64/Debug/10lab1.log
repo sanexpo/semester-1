@@ -1,0 +1,126 @@
+﻿Сборка начата 16.03.2026 23:11:18.
+Окружение на момент начала сборки:
+MSBuildLoadMicrosoftTargetsReadOnly = true
+
+Уровень детализации журнала: Diagnostic.23:11:18.309     1>Проект "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" в узле 2 (целевые объекты Build).
+23:11:18.313     1>Целевой объект "_CheckForInvalidConfigurationAndPlatform: (идентификатор целевого объекта TargetId:2)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "SetTelemetryEnvironmentVariables" зависит от него):
+23:11:18.319     1>Задача "Message" (Идентификатор задачи TaskId:2)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:2)
+                   Задача "Message" (Идентификатор задачи TaskId:3)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:3)
+23:11:18.321     1>Сборка целевого объекта "_CheckForInvalidConfigurationAndPlatform" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:2)
+23:11:18.321     1>Целевой объект "SetTelemetryEnvironmentVariables: (идентификатор целевого объекта TargetId:3)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.DesignTime.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:4)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:4)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:5)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:5)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:6)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:6)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:7)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:7)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:8)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:8)
+23:11:18.333     1>Сборка целевого объекта "SetTelemetryEnvironmentVariables" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:3)
+23:11:18.333     1>Целевой объект "_PrepareForBuild: (идентификатор целевого объекта TargetId:4)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "Build" зависит от него):
+23:11:18.334     1>Сборка целевого объекта "_PrepareForBuild" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:4)
+23:11:18.334     1>Целевой объект "_PrepareForReferenceResolution: (идентификатор целевого объекта TargetId:5)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+23:11:18.334     1>Сборка целевого объекта "_PrepareForReferenceResolution" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:5)
+23:11:18.334     1>Целевой объект "BeforeResolveReferences: (идентификатор целевого объекта TargetId:6)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+23:11:18.334     1>Сборка целевого объекта "BeforeResolveReferences" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:6)
+23:11:18.334     1>Целевой объект "IgnoreJavaScriptOutputAssembly: (идентификатор целевого объекта TargetId:7)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "AssignProjectConfiguration" зависит от него):
+23:11:18.334     1>Сборка целевого объекта "IgnoreJavaScriptOutputAssembly" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:7)
+23:11:18.335     1>Целевой объект "AssignProjectConfiguration: (идентификатор целевого объекта TargetId:8)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+                   Задача "AssignProjectConfiguration" (Идентификатор задачи TaskId:9)
+                   Выполнение задачи "AssignProjectConfiguration" завершено. (Идентификатор задачи TaskId:9)
+23:11:18.336     1>Сборка целевого объекта "AssignProjectConfiguration" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:8)
+23:11:18.336     1>Целевой объект "_SplitProjectReferencesByFileExistence: (идентификатор целевого объекта TargetId:9)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+23:11:18.337     1>Сборка целевого объекта "_SplitProjectReferencesByFileExistence" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:9)
+23:11:18.337     1>Целевой объект "_AddOutputPathToGlobalPropertiesToRemove: (идентификатор целевого объекта TargetId:10)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "_GetProjectReferenceTargetFrameworkProperties" зависит от него):
+23:11:18.337     1>Сборка целевого объекта "_AddOutputPathToGlobalPropertiesToRemove" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:10)
+23:11:18.337     1>Целевой объект "_GetProjectReferenceTargetFrameworkProperties: (идентификатор целевого объекта TargetId:11)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "MSBuild" (Идентификатор задачи TaskId:10)
+                   Выполнение задачи "MSBuild" завершено. (Идентификатор задачи TaskId:10)
+                   Задача "SetRidAgnosticValueForProjects" (Идентификатор задачи TaskId:11)
+                   Выполнение задачи "SetRidAgnosticValueForProjects" завершено. (Идентификатор задачи TaskId:11)
+23:11:18.341     1>Сборка целевого объекта "_GetProjectReferenceTargetFrameworkProperties" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:11)
+23:11:18.341     1>Целевой объект "PrepareProjectReferences: (идентификатор целевого объекта TargetId:12)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveProjectReferences" зависит от него):
+23:11:18.341     1>Сборка целевого объекта "PrepareProjectReferences" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:12)
+23:11:18.341     1>Целевой объект "ResolveProjectReferences: (идентификатор целевого объекта TargetId:13)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+23:11:18.342     1>Сборка целевого объекта "ResolveProjectReferences" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:13)
+23:11:18.342     1>Целевой объект "GetFrameworkPaths: (идентификатор целевого объекта TargetId:14)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+23:11:18.342     1>Сборка целевого объекта "GetFrameworkPaths" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:14)
+23:11:18.342     1>Целевой объект "GetReferenceAssemblyPaths: (идентификатор целевого объекта TargetId:15)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+23:11:18.343     1>Сборка целевого объекта "GetReferenceAssemblyPaths" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:15)
+23:11:18.343     1>Целевой объект "AddExternalIncludDirectoriesToPaths: (идентификатор целевого объекта TargetId:16)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "SetBuildDefaultEnvironmentVariables" зависит от него):
+23:11:18.343     1>Сборка целевого объекта "AddExternalIncludDirectoriesToPaths" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:16)
+23:11:18.343     1>Целевой объект "SetBuildDefaultEnvironmentVariables: (идентификатор целевого объекта TargetId:17)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:12)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:12)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:13)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:13)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:14)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:14)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:15)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:15)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:16)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:16)
+23:11:18.344     1>Сборка целевого объекта "SetBuildDefaultEnvironmentVariables" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:17)
+23:11:18.344     1>Целевой объект "GetResolvedWinMD: (идентификатор целевого объекта TargetId:18)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+23:11:18.361     1>Сборка целевого объекта "GetResolvedWinMD" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:18)
+23:11:18.361     1>Целевой объект "_CheckWindowsSDKInstalled: (идентификатор целевого объекта TargetId:19)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.WindowsSDK.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+23:11:18.362     1>Сборка целевого объекта "_CheckWindowsSDKInstalled" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:19)
+23:11:18.362     1>Целевой объект "SetCABuildNativeEnvironmentVariables: (идентификатор целевого объекта TargetId:20)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VisualStudio\v18.0\CodeAnalysis\Microsoft.CodeAnalysis.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:17)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:17)
+23:11:18.363     1>Сборка целевого объекта "SetCABuildNativeEnvironmentVariables" в проекте "10lab1.vcxproj" завершена.: (идентификатор целевого объекта TargetId:20)
+23:11:18.363     1>Целевой объект "PrepareForBuild: (идентификатор целевого объекта TargetId:21)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+                   Задача "VCMessage" (Идентификатор задачи TaskId:18)
+23:11:18.373     1>C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(473,5): error MSB8020: Не удается найти средства сборки для Visual Studio 2022 (набор инструментов платформы = "v143"). Чтобы выполнить сборку с использованием средств сборки v143 установите средства сборки Visual Studio 2022.  Кроме того, можно выполнить обновление до текущей версии средств Visual Studio, перейдя в меню "Проект" или щелкнув решение правой кнопкой мыши и выбрав "Обновить решение...".
+                   Выполнение задачи "VCMessage" завершено с ошибкой. (Идентификатор задачи TaskId:18)
+23:11:18.373     1>Сборка целевого объекта "PrepareForBuild" в проекте "10lab1.vcxproj" завершена с ошибкой.: (идентификатор целевого объекта TargetId:21)
+23:11:18.375     1>Сборка проекта "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Итоги по проекту:
+       67 мс вызовов   1 E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj
+                 67 мс вызовов   1 Build                                   
+
+Итоги по целям:
+        0 мс вызовов   1 _PrepareForReferenceResolution          
+        0 мс вызовов   1 BeforeResolveReferences                 
+        0 мс вызовов   1 IgnoreJavaScriptOutputAssembly          
+        0 мс вызовов   1 _AddOutputPathToGlobalPropertiesToRemove
+        0 мс вызовов   1 PrepareProjectReferences                
+        0 мс вызовов   1 GetFrameworkPaths                       
+        0 мс вызовов   1 AddExternalIncludDirectoriesToPaths     
+        1 мс вызовов   1 GetReferenceAssemblyPaths               
+        1 мс вызовов   1 SetCABuildNativeEnvironmentVariables    
+        1 мс вызовов   1 ResolveProjectReferences                
+        1 мс вызовов   1 _SplitProjectReferencesByFileExistence  
+        1 мс вызовов   1 _CheckWindowsSDKInstalled               
+        1 мс вызовов   1 _PrepareForBuild                        
+        1 мс вызовов   1 SetBuildDefaultEnvironmentVariables     
+        2 мс вызовов   1 AssignProjectConfiguration              
+        4 мс вызовов   1 _GetProjectReferenceTargetFrameworkProperties
+        8 мс вызовов   1 _CheckForInvalidConfigurationAndPlatform
+       10 мс вызовов   1 PrepareForBuild                         
+       13 мс вызовов   1 SetTelemetryEnvironmentVariables        
+       17 мс вызовов   1 GetResolvedWinMD                        
+
+Итоги по задачам:
+        0 мс вызовов   1 SetRidAgnosticValueForProjects          
+        1 мс вызовов   2 Message                                 
+        1 мс вызовов   1 MSBuild                                 
+        1 мс вызовов   1 AssignProjectConfiguration              
+        6 мс вызовов  11 SetEnv                                  
+       10 мс вызовов   1 VCMessage                               
+
+Ошибка сборки.
+
+                   "E:\пи\1 сем\оаип\10 лаба\10lab\10lab1\10lab1.vcxproj" (целевой объект Build ) (1) ->
+                   (Целевой объект PrepareForBuild) -> 
+                     C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(473,5): error MSB8020: Не удается найти средства сборки для Visual Studio 2022 (набор инструментов платформы = "v143"). Чтобы выполнить сборку с использованием средств сборки v143 установите средства сборки Visual Studio 2022.  Кроме того, можно выполнить обновление до текущей версии средств Visual Studio, перейдя в меню "Проект" или щелкнув решение правой кнопкой мыши и выбрав "Обновить решение...".
+
+    Предупреждений: 0
+    Ошибок: 1
+
+Прошло времени 00:00:00.06

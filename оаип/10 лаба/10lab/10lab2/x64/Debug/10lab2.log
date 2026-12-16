@@ -1,0 +1,4 @@
+﻿  10lab2.cpp
+E:\пи\оаип\10 лаба\10lab\10lab2\10lab2.cpp(4,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+E:\пи\оаип\10 лаба\10lab\10lab2\10lab2.cpp(9,29): warning C4305: инициализация: усечение из "double" в "float"
+  10lab2.vcxproj -> E:\пи\оаип\10 лаба\10lab\x64\Debug\10lab2.exe
