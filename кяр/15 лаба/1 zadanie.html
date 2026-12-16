@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="1 zadanie.css">
+</head>
+<body>
+    <div class="gallery">
+        <div id="card1">
+            <img src="1.jpg" id="firstimg">
+            <div class="description">
+                Лесная полянка купается в огненном свете уходящего солнца. 
+                Каждая травинка, каждый листок на опушке будто тлеет изнутри, отливая медью и золотом. 
+                Длинные, косые тени от стволов ложатся бархатными полосами, превращая полянку в полосатый ковер из света и тьмы. 
+                Воздух густой, теплый и неподвижный, напоенный ароматом нагретой за день хвои и земли.
+            </div>
+        </div>
+        <div id="card2">
+            <img src="2.jpg" id="secondimg">
+        </div>
+        <div id="card3">
+            <img src="3.jpg" id="thirdimg">
+        </div>
+    </div>
+    <script>
+        const card1 = document.getElementById('card1');
+        const firstimg = document.getElementById('firstimg');
+        const description = card1.querySelector('.description');
+        card1.addEventListener('mouseover', function() {
+            firstimg.style.display = 'none';
+            description.style.display = 'block';
+        });
+        card1.addEventListener('mouseout', function() {
+            description.style.display = 'none';
+            firstimg.style.display = 'block';
+        });
+        const secondimg = document.getElementById('secondimg');
+        secondimg.addEventListener('click', function() {
+            secondimg.style.outline = secondimg.style.outline ? '' : '10px solid red';
+        });
+        const card3 = document.getElementById('card3');
+        const thirdimg = document.getElementById('thirdimg');
+        const originalSrc = thirdimg.src;
+        const newSrc = '4.jpeg';
+        card3.addEventListener('mouseover', function() {
+            thirdimg.src = newSrc;
+        });
+        card3.addEventListener('mouseout', function() {
+            thirdimg.src = originalSrc;
+        });
+</script>
+
+</body>
+</html>

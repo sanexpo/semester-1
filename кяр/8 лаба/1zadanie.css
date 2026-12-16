@@ -1,0 +1,25 @@
+aside
+{
+    float: right;
+}
+.nav
+{
+    list-style: none;
+}
+.nav > li:nth-child(1) > a:link
+{
+    color: red;
+    text-decoration: none;
+}
+.nav > li:nth-child(2) > a:visited
+{
+    color: #8B0000;
+}
+.nav > li:nth-child(3) > a:hover
+{
+    color: green;
+}
+.nav > li:nth-child(4) > a:active
+{
+    color: rgb(184, 134, 11);
+}

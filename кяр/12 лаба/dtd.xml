@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="1 zadanie.css"?>
+<!DOCTYPE shop [
+    <!ELEMENT shop (product+)>
+    <!ELEMENT product (name, category, price)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT category (#PCDATA)>
+    <!ELEMENT price (#PCDATA)>
+    <!ENTITY byn "BYN">
+    <!ENTITY phone "телефон">
+    <!ENTITY tv "телевизор">
+    <!ENTITY camera "фотоаппарат">
+    <!ENTITY vacuum "пылесос">
+    <!ENTITY washer "стиральная машина">
+]>
+<shop>
+    <product>
+        <name>iPhone 15</name>
+        <category>&phone;</category>
+        <price>2000 &byn;</price>
+    </product>
+    <product>
+        <name>Samsung 55"</name>
+        <category>&tv;</category>
+        <price>1700 &byn;</price>
+    </product>
+    <product>
+        <name>Canon EOS R100 Kit</name>
+        <category>&camera;</category>
+        <price>2300 &byn;</price>
+    </product>
+    <product>
+        <name>Dreame H12 Pro</name>
+        <category>&vacuum;</category>
+        <price>1350 &byn;</price>
+    </product>
+    <product>
+        <name>LG F2V5HS5W</name>
+        <category>&washer;</category>
+        <price>1560 &byn;</price>
+    </product>
+</shop>

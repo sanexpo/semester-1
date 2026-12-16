@@ -1,0 +1,112 @@
+.header .nav, .header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer, .main div, .header {
+  border: 1px solid black;
+}
+
+form input[type=button], form legend, .main .zagolovok {
+  text-align: center;
+  background-image: url(images.jfif);
+  color: white;
+}
+
+.footer, .header {
+  background-image: linear-gradient(to right, brown, black);
+  text-align: center;
+  color: white;
+}
+
+.img1:hover {
+  transform: rotate(45deg);
+}
+
+.img2:hover {
+  transform: rotate(90deg);
+}
+
+.img3:hover {
+  transform: rotate(135deg);
+}
+
+.img4:hover {
+  transform: rotate(180deg);
+}
+
+.header img {
+  margin-left: 150px;
+}
+.header .nav {
+  width: 81%;
+  height: 100%;
+  align-self: center;
+}
+.header .nav div {
+  width: 15%;
+  height: 30%;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 30px;
+}
+.header .nav div a {
+  text-decoration: none;
+  color: white;
+}
+.header .nav div:nth-child(1) {
+  margin-left: 300px;
+}
+
+.main form {
+  border-style: none;
+}
+.main form div {
+  border-style: none;
+}
+form legend {
+  font-size: 24px;
+  font-weight: bold;
+}
+form div {
+  margin-top: 20px;
+}
+form .legend {
+  margin-top: 0;
+}
+form label {
+  font-size: 17px;
+  display: inline-block;
+  width: 170px;
+  vertical-align: top;
+  text-align: left;
+  margin-right: 15px;
+  margin-left: 10px;
+}
+form input[type=email] {
+  margin-bottom: 20px;
+}
+form input[type=button] {
+  font-size: 17px;
+}
+form input:focus {
+  background-color: black;
+  color: white;
+}
+form input[type=radio] {
+  accent-color: black;
+}
+
+.zav {
+  font-size: 20px;
+}
+
+.zavp {
+  color: black;
+  font-size: 16px;
+}
+
+.news {
+  gap: 20px;
+}/*# sourceMappingURL=main.css.map */

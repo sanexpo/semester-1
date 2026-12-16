@@ -1,0 +1,89 @@
+@font-face
+{
+font-family: 'Carveat';
+src: url('fonts/ofont.ru_Cramaten.ttf');
+}
+@font-face
+{
+font-family: 'Exo2';
+src: url('fonts/Exo2.ttf');
+}
+@font-face
+{
+font-family: 'Comfortaa';
+src: url('fonts/ofont.ru_Comfortaa.ttf');
+}
+h1
+{
+font-family: 'Carveat';
+text-align: center;
+margin-bottom: 0px;
+text-shadow: rgb(46, 46, 52) 3px 3px 10px;
+font-weight: bold;
+font-size: 45px;
+}
+h2
+{
+font-family: 'Exo2';
+text-align: left;
+text-indent: 25px;
+margin-top: 0.2rem;
+margin-bottom: 1.2em;
+}
+h2.oneh2 
+{
+margin-bottom: 0px;
+}
+p
+{
+font-family: 'Comfortaa';
+text-indent: 25px;
+font-size: 20px;
+text-align: justify;
+line-height: 200%;
+margin-top: 0;
+margin-bottom: 0;
+}
+p.onep::first-letter 
+{
+margin-bottom: 0px;
+font-weight: bold;
+font-size: 45px;
+color: white;
+background-color: hsla(275, 100%, 10%, 1);
+}
+p.twop::first-letter 
+{
+margin-top: 0px;
+font-weight: bold;
+font-size: 45px;
+color: white;
+background-color: hsla(275, 100%, 10%, 1);
+}
+p.threep::first-letter 
+{
+margin-top: 0px;
+font-weight: bold;
+font-size: 45px;
+color: white;
+background-color: hsla(275, 100%, 10%, 1);
+}
+p.fourp::first-line
+{
+color: red;
+}
+ol
+{
+list-style-type: upper-roman;
+}
+ol > li
+{
+color: black;
+font-family: 'Comfortaa';
+text-indent: 25px;
+font-size: 20px;
+}
+li::marker
+{
+color:blue;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Градиенты</title>
+<style>
+     body {
+        display: flex;
+        justify-content: center;
+        height: 20vh;
+        margin: 0px;
+    }
+    .container {
+        display: flex;
+        
+    }
+    div  {
+        width: 100%;
+        list-style: none;
+        background-repeat: no-repeat;
+        background-position: 0 4px;
+        padding-left: 10px;
+        margin-bottom: 10px;
+    }
+    .container>div
+    {
+        max-height: 150px;
+        max-width: 150px;
+        margin-right: 20px;
+    }
+    .one
+    {
+        background-image: linear-gradient(to bottom, yellow, black); 
+       
+    }
+    .two
+    {
+        background-image: repeating-linear-gradient(45deg, yellow 0px, yellow 5px, black 5px, black 10px);
+    }
+    .three
+    { 
+        background-image: radial-gradient(circle, yellow, #67fb93)
+    }
+    .four
+    {
+        background-image: repeating-radial-gradient(circle, yellow 0px, yellow 5px, black 5px, black 10px);
+    }
+    .five
+    {
+        background-image: radial-gradient(circle, rgb(50, 0, 44), rgb(128, 0, 81), transparent), linear-gradient(to bottom, rgb(0, 153, 255), rgb(1, 255, 48))
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="one"></div>
+    <div class="two"></div>
+    <div class="three"></div>
+    <div class="four"></div>
+    <div class="five"></div>
+</div>
+</body>
+</html>

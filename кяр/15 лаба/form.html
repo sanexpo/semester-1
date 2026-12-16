@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Форма студента</title>
+<style>
+    form {
+        border: 2px solid #000;
+        padding: 15px;
+        max-width: 400px;
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+    }
+    footer {
+        margin-top: 20px;
+        padding: 10px;
+        border-top: 2px solid #000;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+    <form id="studentForm">
+        <h1>Данные студента</h1>
+        <label>Имя студента:
+            <input type="text" id="firstName" required placeholder="обязательно заполнить">
+        </label>
+        <label>Отчество студента:
+            <input type="text" id="middleName" required placeholder="обязательно заполнить">
+        </label>
+        <label>Фамилия студента:
+            <input type="text" id="lastName" required placeholder="обязательно заполнить">
+        </label>
+        <label>Адрес почты:
+            <input type="email" id="email" required>
+        </label>
+        <label>Контактный номер:
+            <input type="tel" id="phone" required>
+        </label>
+        <label>Факультет:
+            <select id="faculty" required>
+                <option value="">Выберите факультет</option>
+                <option value="ИТ">ИТ</option>
+                <option value="ХТИТ">ХТИТ</option>
+                <option value="ПиМ">ПиМ</option>
+            </select>
+        </label>
+        <label>Группа:
+            <select id="group" required>
+                <option value="">Выберите группу</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+            </select>
+        </label>
+        <label>Курс:
+            <select id="course" required>
+                <option value="">Выберите курс</option>
+                <option value="1">1 курс</option>
+                <option value="2">2 курс</option>
+                <option value="3">3 курс</option>
+                <option value="4">4 курс</option>
+            </select>
+        </label>
+        <label>Социальные сети:</label>
+        <input type="checkbox" class="social" value="VK"> VK
+        <input type="checkbox" class="social" value="Facebook"> Facebook
+        <input type="checkbox" class="social" value="Instagram"> Instagram
+        <br><br>
+        <button type="button" onclick="showData()">Отправить</button>
+    </form>
+    <footer id="output"></footer>
+
+<script>
+function showData() {
+    var firstName = document.getElementById("firstName").value;
+    var middleName = document.getElementById("middleName").value;
+    var lastName = document.getElementById("lastName").value;
+    var email = document.getElementById("email").value;
+    var phone = document.getElementById("phone").value;
+
+    var faculty = document.getElementById("faculty").value;
+    var group = document.getElementById("group").value;
+    var course = document.getElementById("course").value;
+
+    var socialCheckboxes = document.querySelectorAll(".social");
+    var selectedSocials = [];
+    for (var i = 0; i < socialCheckboxes.length; i++) 
+    {
+        if (socialCheckboxes[i].checked) 
+        {
+            selectedSocials.push(socialCheckboxes[i].value);
+        }
+    }
+    var summary = "ФИО: " + lastName + " " + firstName + " " + middleName +
+        ", email: " + email + ", телефон: " + phone +
+        ", факультет: " + faculty + ", группа: " + group + ", курс: " + course +
+        ", соцсети: " + (selectedSocials.length ? selectedSocials.join(", ") : "не выбрано");
+    document.getElementById("output").innerText = summary;
+}
+</script>
+</body>
+</html>

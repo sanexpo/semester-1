@@ -1,0 +1,166 @@
+@import 'variable.scss';
+%flex-box
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+%border
+{
+    border: 1px solid black;
+}
+%background
+{
+    text-align: center;
+    background-image: url(images.jfif); 
+    color: white;
+}
+%form
+{
+    background-image: linear-gradient(to right, brown, black);
+    text-align: center;
+    color: white;
+}
+@mixin fsize
+{
+    font-size: 17px;
+}
+@function font-size ($size, $coefficient)
+{
+    @return $size*$coefficient;
+}
+@mixin pcolor ($size, $coefficient)
+{
+    @if ($size*$coefficient > 20px)
+    {
+        color: brown;
+    }
+    @else
+    {
+        color: black;
+    }
+}
+@for $i from 1 through 4
+{   
+    .img#{$i}:hover {transform: rotate($i*45deg);} 
+}
+.header
+{
+    @extend %border;
+    @extend %flex-box;
+    @extend %form;
+    img
+    {
+        margin-left: 150px;
+        
+    }
+    .nav
+    {
+        width: 81%;
+        height: 100%;
+        align-self:center;
+        @extend %flex-box;
+        div
+        {
+            width: 15%;
+            height: 30%;
+            text-align: center;
+            margin-top: 15px;
+            font-size: 30px;
+            a
+            {
+                text-decoration: none;
+                color: white;
+            }
+        }
+        div:nth-child(1)
+        {
+            margin-left: 300px;
+        }
+    }
+}
+.main
+{
+    div
+    {
+        @extend %border;
+    }
+    form
+    {
+        border-style: none;
+        div
+        {
+            border-style: none;
+        }
+    }
+    .zagolovok
+    {
+        @extend %background;
+    }
+}
+.footer
+{
+    @extend %border;
+    @extend %form;
+}
+form 
+{
+    legend
+    {
+        font-size: 24px;
+        font-weight: bold;
+        @extend %background;
+    }
+    div
+    {
+        margin-top: 20px;
+    }
+    .legend
+    {
+        margin-top: 0;
+    }
+    label 
+    {
+        @include fsize;
+        display: inline-block;
+        width: 170px;
+        vertical-align: top;
+        text-align: left;
+        margin-right: 15px;
+        margin-left: 10px;
+    }
+    input
+    {
+        &[type="email"]
+        {
+            margin-bottom: 20px;
+        }
+        &[type="button"]
+        {
+            @extend %background;
+            @include fsize;
+        }
+        &:focus
+        {
+            background-color: black;
+            color:white;
+        }
+        &[type="radio"]
+        {
+            accent-color: black;
+        }
+    }
+}
+.zav 
+{
+    font-size: $size;
+}
+.zavp
+{
+    @include pcolor($size, $coefficient);
+    font-size: font-size($size, $coefficient);
+}
+.news
+{
+    gap: 20px;
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="2 zadanie.xsl"?> 
+<group>
+    <student>
+        <name>Подгурский Александр</name>
+        <opi>9</opi>
+        <kyr>7</kyr>
+        <oaip>5</oaip>
+    </student>
+    <student>
+        <name>Демосюк Матвей</name>
+        <opi>6</opi>
+        <kyr>8</kyr>
+        <oaip>4</oaip>
+    </student>
+    <student>
+        <name>Пасевич Алексей</name>
+        <opi>5</opi>
+        <kyr>9</kyr>
+        <oaip>3</oaip>
+    </student>
+    <student>
+        <name>Филон Алина</name>
+        <opi>8</opi>
+        <kyr>6</kyr>
+        <oaip>7</oaip>
+    </student>
+    <student>
+        <name>Извеков Иван</name>
+        <opi>7</opi>
+        <kyr>6</kyr>
+        <oaip>4</oaip>
+    </student>
+</group>

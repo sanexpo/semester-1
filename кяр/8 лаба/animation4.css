@@ -1,0 +1,53 @@
+div:nth-child(1) > img
+{
+    display: inline-block;
+    position: absolute;
+    height: 125px;
+    width: 125px;
+    margin-left: 30px;
+    margin-top: 100px;
+}
+@keyframes smeshariki1
+{
+    0% {left: 0; top: 0; transform: perspective(100px) rotateY(20deg);}
+    50% {left: 0; top: 0; transform: perspective(100px) rotateY(0deg);}
+    100% {left: 0; top: 0;}
+}
+@keyframes smeshariki2
+{
+    0% {left: 20px; top: 0; transform: perspective(100px) rotateY(20deg);}
+    50% {left: 20px; top: 0; transform: perspective(100px) rotateY(0deg);}
+    100% {left: 125px; top: 0; filter: blur(10px);}
+}
+@keyframes smeshariki3
+{
+    0% {left: 40px; top: 0; transform: perspective(100px) rotateY(20deg);}
+    50% {left: 40px; top: 0; transform: perspective(100px) rotateY(0deg);}
+    100% {left: 250px; top: 0; filter: grayscale(1);}
+}
+@keyframes smeshariki4
+{
+    0% {left: 60px; top: 0; transform: perspective(100px) rotateY(20deg);}
+    50% {left: 60px; top: 0; transform: perspective(100px) rotateY(0deg);}
+    100% {left: 375px; top: 0; filter: invert(1);}
+}
+div:nth-child(1) > img:nth-child(1)
+{
+    animation: smeshariki1 6s linear infinite;
+}
+div:nth-child(1) > img:nth-child(2)
+{
+    animation: smeshariki2 6s linear infinite;
+}
+div:nth-child(1) > img:nth-child(3)
+{
+    animation: smeshariki3 6s linear infinite;
+}
+div:nth-child(1) > img:nth-child(4)
+{
+    animation: smeshariki4 6s linear infinite;
+}
+h1
+{
+    text-align: center;
+}

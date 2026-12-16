@@ -1,0 +1,52 @@
+span
+{
+    color: rgb(100, 222, 123);
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1, h2, h3, h4, h5, h6
+{
+    color:purple;
+    font-family: Monotype Corsiva;
+}
+.one
+{
+    color:red;
+    font-family: 'Times New Roman';
+    font-size: 18pt;
+    list-style-type: disc; 
+}
+.two
+{
+    color:yellow;
+    font-family: 'Times New Roman';
+    font-size: 20pt;
+    list-style-type: square; 
+}
+.three
+{
+    color:green;
+    font-family: 'Times New Roman';
+    font-size: 22pt;
+    list-style-type: circle;
+}
+table
+{
+    width: 100%;
+    caption 
+    {
+        font-weight: bold;    
+    }
+    td 
+    {
+        border: 1px solid #333; 
+        padding: 0.5em; 
+    }
+}
+p
+{
+    color:blue;
+    font-family: Arial;
+    font-size: 16pt;
+}
+    

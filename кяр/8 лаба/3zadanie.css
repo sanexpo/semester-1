@@ -1,0 +1,32 @@
+nav ul 
+{
+    position: absolute;
+    background-color: yellow;
+    border: 1px solid black;
+}
+ul, li
+{
+    list-style: none;
+    padding-left: 0;
+}
+nav li:hover ul
+{
+    display: block;
+}
+.linkli
+{
+    background-color: darksalmon;
+    border: 1px dashed black;
+}
+.menu
+{
+    width: 140px;
+    display: inline-block;
+    text-decoration: none;
+}
+.second
+{
+    position: absolute;
+    display: none;
+}
+

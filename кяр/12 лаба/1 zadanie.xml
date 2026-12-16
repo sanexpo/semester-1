@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="1 zadanie.css"?>
+<shop>
+    <product>
+        <name>iPhone 15</name>
+        <category>телефон</category>
+        <price>2000 BYN</price>
+    </product>
+    <product>
+        <name>Samsung 55"</name>
+        <category>телевизор</category>
+        <price>1700 BYN</price>
+    </product>
+    <product>
+        <name>Canon EOS R100 Kit</name>
+        <category>фотоаппарат</category>
+        <price>2300 BYN</price>
+    </product>
+    <product>
+        <name>Dreame H12 Pro</name>
+        <category>пылесос</category>
+        <price>1350 BYN</price>
+    </product>
+    <product>
+        <name>LG F2V5HS5W</name>
+        <category>стиральная машина</category>
+        <price>1560 BYN</price>
+    </product>
+</shop>

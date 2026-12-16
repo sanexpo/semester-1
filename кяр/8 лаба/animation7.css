@@ -1,0 +1,17 @@
+div
+{
+    height: 300px;
+    width: 300px;
+    text-align: justify;
+    color: #ccff00;
+    font-weight: bold;
+}
+@keyframes smeshariki
+{
+    0% {color: #ccff00;}
+    100% {color: rgb(0, 55, 255);}
+}
+div > p:hover
+{
+    animation: smeshariki 5s linear infinite; 
+}

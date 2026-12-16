@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Регистрация постоянного клиента</title>
+<style>
+    label 
+    {
+        display: inline-block;
+        width: 170px;
+        vertical-align: top;
+        text-align: left;
+        margin-right: 15px;
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+    input
+    {
+        margin-top: 10px;
+    }
+    form
+    {
+        width: 400px;
+        background-color: indigo;
+        color: white;
+        font-size: 1.2em;
+    }
+    button
+    {
+        text-align: right;
+    }
+    input[type="text"], input[type="email"]
+    {
+        background-color: rgba(255, 255, 255, .5);
+        color: rgba(255, 255, 255, 1);
+        box-shadow: inset 0 0 10px rgba(255, 255, 255, .75);
+        border-radius: 4px;
+    }
+    input[type="text"]:focus
+    {
+        background-color: white;
+        color:black;
+    }
+    input[type="button"]
+    {
+        background-color: navy;
+        box-shadow: 0 0 4px white;
+        color: white;
+        margin-bottom: 10px;
+    }
+    legend
+    {
+        text-align: center;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<form>
+    <legend>Регистрация постоянного клиента</legend>
+    <label for="familia">Фамилия:</label>
+    <input type="text" id='familia' name='familia'>
+    <label for="name">Имя:</label>
+    <input type="text" id="name" name="name">
+    <label for="otchestvo">Отчество:</label>
+    <input type="text" id="otchestvo" name="otchestvo">
+    <label for="age">Ваш возраст:</label>
+    <input type="text" id="age" name="age">
+    <label for="pol">Пол:</label>
+    <input type="checkbox" id="pol" name="pol">мужской
+    <input type="checkbox" id="pol" name="pol">женский
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+    <label for="countri">Страна проживания:</label>
+    <input type="text" id="countri" name="countri">
+    <label for="info">Откуда вы узнали про нас?</label>
+    <input type="text" id="info" name="info" list="inf" placeholder="Выберите вариант">
+    <datalist id="inf">
+        <option>В интеренете</option>
+        <option>От знакомых</option>
+        <option>В рекламе</option>
+    </datalist>
+    <label for="date">Дата заполнения</label>
+    <input type="date" id="date" name="date">
+    <label for="registr"></label>
+    <input type="button" id="registr" value="Регистрация">
+    <input type="button" value="Отмена">
+</form>
+</body>
+</html>

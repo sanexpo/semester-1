@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="1zadanie.css">
+    <link href="1280.css" rel="stylesheet" media="(max-width: 1280px)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width: 500px)
+        {
+            figcaption
+            {
+                color: red !important; 
+            }
+        }
+    </style>
+    <style>
+        @import url("768.css");
+    </style>
+</head>
+<body>
+    <div class="menu">Содержание &#8801;</div>
+    <nav class="nav">
+        <ul>
+            <li><a href="#flex">Flexbox-вёрстка</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#text">Text</a></li>
+            <li><a href="#audio">Audio</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div id="flex"><h1>Flexbox-вёрстка</h1></div>
+        <div id="video">
+            <video width="100%" height="250" controls autoplay muted>
+            <source src="video1.mp4" type="video/mp4"> </video>
+            <video width="100%" height="250" controls autoplay muted>
+            <source src="video2.mp4" type="video/mp4"> </video>
+            <video width="100%" height="250" controls autoplay muted>
+            <source src="video3.mp4" type="video/mp4"> </video>
+        </div>
+        <div id="text"><p>
+            Flexbox — это современный инструмент CSS для верстки, который позволяет легко и гибко выравнивать и распределять элементы внутри контейнера. 
+            Он идеально подходит для создания одномерных макетов, будь то строка или столбец. 
+            Главное преимущество Flexbox заключается в его способности автоматически рассчитывать размеры и положение элементов, чтобы они оптимально заполняли доступное пространство. 
+            Это особенно удобно при создании адаптивных интерфейсов, которые должны корректно отображаться на разных устройствах. 
+            Flexbox интуитивно понятен, так как его свойства логично описывают выравнивание и распределение свободного места. 
+            Например, свойство flex-grow позволяет элементам растягиваться, заполняя контейнер, а flex-shrink — сжиматься при нехватке места. 
+            Благодаря этому подходу создание сложных выравниваний, которые раньше требовали множества строк кода, теперь сводится к нескольким простым свойствам.
+        </p></div>
+        <div id="audio">
+             <audio controls>
+                <source src="Who s Next - Ken Car$on  5WnHg.mp3">
+              </audio>
+               <audio controls>
+                <source src="Hollywood s Bleeding - Post Malone  3Te52.mp3">
+              </audio>
+               <audio controls>
+                <source src="Foot Fungus - Ski Mask The Slump God  35Xpe.mp3">
+              </audio>
+        </div>
+    </div>
+    <div class="foto">
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+        <figure><img src="barash.jpg"><figcaption>Бараш</figcaption></figure>
+    </div>
+</body>
+</html>

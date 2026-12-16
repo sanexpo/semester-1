@@ -1,0 +1,76 @@
+div:nth-child(1) > img, div:nth-child(3) > img
+{
+    height: 125px;
+    width: 125px;
+    margin-left: 50px;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+div:nth-child(1) > img:nth-child(2):hover
+{
+    transform: scale(0.5);
+}
+div:nth-child(1) > img:nth-child(3):hover
+{
+    transform: rotate(45deg);
+}
+div:nth-child(1) > img:nth-child(4):hover
+{
+    transform: translate(50px);
+}
+div:nth-child(1) > img:nth-child(5):hover
+{
+    transform: skew(-20deg);
+}
+div:nth-child(2) > button
+{
+    height: 50px;
+    width: 170px;
+    background-color: white;
+    margin-left: 10px;
+    margin-bottom: 25px;
+}
+div:nth-child(2) > button:nth-child(2):hover
+{
+    background-color: black;
+    color: white;
+    border-style: none;
+}
+div:nth-child(2) > button:nth-child(3):hover
+{
+    border: 5px solid red;
+    outline: 5px solid yellow;
+}
+div:nth-child(2) > button:nth-child(4):hover
+{
+    border: 5px solid green;
+    border-left-style: none;
+    border-right-style: none;
+}
+div:nth-child(2) > button:nth-child(5):hover
+{
+    border: 5px solid blue;
+    border-top-style: none;
+    border-bottom-style: none;
+}
+div:nth-child(2) > button:nth-child(6):hover
+{
+    border-style: none;
+    background-image: radial-gradient(circle, rgb(248, 223, 2), rgb(241, 20, 189), rgb(50, 206, 254))
+}
+div:nth-child(3) > img:nth-child(2), div:nth-child(3) > img:nth-child(4)
+{
+    transform: perspective(200px) rotateX(30deg);
+}
+div:nth-child(3) > img:nth-child(3)
+{
+    transform: perspective(150px) rotateY(30deg);
+}
+div:nth-child(3) > img:nth-child(5)
+{
+    transform: perspective(150px) rotateY(-30deg);
+}
+h2
+{
+    text-align: center;
+}

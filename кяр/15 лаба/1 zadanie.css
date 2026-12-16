@@ -1,0 +1,20 @@
+.gallery
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+img
+{
+    width: 94%;
+    height: 94%;
+    margin: 3%;
+}
+.description
+{
+    background-color: black;
+    color: white;
+    display: none;
+    font-size: 21pt;
+    margin-top: 18px;
+}

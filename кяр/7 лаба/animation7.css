@@ -1,0 +1,23 @@
+div
+{
+    height: 300px;
+    width: 300px;
+    text-align: justify;
+    color: #ccff00;
+    font-weight: bold;
+}
+div > p:hover
+{
+    transition: color 5s linear;
+    color: red;
+}
+@keyframes zagolovok
+{
+    0% {filter: opacity(0);}
+    100% {filter: opacity(80%);}
+}
+h1
+{
+    animation: zagolovok 5s linear infinite;
+    animation-direction: alternate; 
+}

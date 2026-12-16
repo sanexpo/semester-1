@@ -1,0 +1,12 @@
+figcaption
+{
+    color: green;
+}
+.foto
+{
+    flex-wrap: wrap;
+}
+img
+{
+    width: 100%;
+}
