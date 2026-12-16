@@ -1,0 +1,3 @@
+﻿  doop.cpp
+E:\пи\оаип\13 лаба\13lab\doop\doop.cpp(12,15): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  doop.vcxproj -> E:\пи\оаип\13 лаба\13lab\x64\Debug\doop.exe

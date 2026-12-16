@@ -1,0 +1,3 @@
+﻿  dop3.cpp
+E:\пи\оаип\13 лаба\13lab\dop3\dop3.cpp(10,25): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  dop3.vcxproj -> E:\пи\оаип\13 лаба\13lab\x64\Debug\dop3.exe

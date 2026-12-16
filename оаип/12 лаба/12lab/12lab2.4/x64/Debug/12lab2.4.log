@@ -1,0 +1,3 @@
+﻿  12lab2.4.cpp
+E:\пи\оаип\12 лаба\12lab\12lab2.4\12lab2.4.cpp(3,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  12lab2.4.vcxproj -> E:\пи\оаип\12 лаба\12lab\x64\Debug\12lab2.4.exe
